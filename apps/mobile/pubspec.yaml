@@ -1,0 +1,85 @@
+name: nammahealth
+description: "NammaHealth - Rural Health Super App for Tamil Nadu"
+version: 1.0.0+1
+publish_to: "none"
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # HTTP Client
+  dio: ^5.6.0
+
+  # Supabase
+  supabase_flutter: ^2.5.0
+
+  # Secure Storage
+  flutter_secure_storage: ^9.0.0
+
+  # Location
+  geolocator: ^12.0.0
+  permission_handler: ^11.3.1
+  google_maps_flutter: ^2.9.0
+
+  # Speech & Audio
+  speech_to_text: ^7.0.0
+  
+  # Camera & Images
+  image_picker: ^1.1.2
+  cached_network_image: ^3.4.1
+
+  # UI
+  google_fonts: ^6.2.1
+  fl_chart: ^0.69.0
+  lottie: ^3.1.2
+  shimmer: ^3.0.0
+
+  # Utils
+  intl: ^0.19.0
+  url_launcher: ^6.3.0
+  share_plus: ^10.0.2
+  connectivity_plus: ^6.0.5
+  local_auth: ^2.3.0
+  package_info_plus: ^8.1.1
+
+  # JSON
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+  flutter_tts: ^4.2.5
+  geocoding: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.12
+  riverpod_generator: ^2.4.3
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/onboarding/
+    - assets/animations/
+    - assets/icons/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#1A2E1A"
+  adaptive_icon_foreground: "assets/icons/app_icon.png"

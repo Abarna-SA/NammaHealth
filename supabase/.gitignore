@@ -1,0 +1,12 @@
+# ============================================================
+# supabase/.gitignore
+# ============================================================
+
+# Supabase CLI temp files
+.temp/
+
+# Migrations contain proprietary schema — not for public exposure
+migrations/
+
+# Seed data contains real Tamil Nadu hospital/medicine data
+seed.sql
